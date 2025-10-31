@@ -1,0 +1,41 @@
+Bildupload für Inhaltsseiten für Zen Cart 1.5.7j deutsch
+Version 1.0.0
+2025-10-30
+
+Mit dieser Erweiterung können Bilder, die auf Inhaltsseiten (Define Pages, EZ Pages, News Pages) eingebunden werden sollen, per Shopadministration hochgeladen werden.
+Dadurch ist es nicht mehr notwendig, solche Bilder vorher per FTP hochzuladen.
+Die Bilduplaod Administration zeigt auch die in den verschiedenen Unterordnern unter dem Hauptbildverzeichnis images vorhandenen Bilder an und zeigt den entsprechenden HTML Code (<img src="..."), der dann einfach im HTML Editor beim Bearbeiten einer Define Page oder EZ Page an die gewünschte Stelle kopiert werden kann.
+
+VORAUSSETZUNG:
+Dieses Modul ist als encapsulated plugin konzipiert und erfordert das Plugin Manager Update 1.2.0 für Zen Cart 1.5.7j deutsch
+Stellen Sie sicher, dass Sie das Plugin Manager Update 1.2.0 in Ihrem 1.5.7j Shop installiert haben, bevor Sie dieses Modul installieren:
+https://www.zen-cart-pro.at/knowledgebase/plugin-manager-update-fuer-zen-cart-1-5-7j-deutsch/
+
+
+INSTALLATION
+
+1)
+Shop in den Wartungsmodus setzen
+
+2)
+Dateien/Ordner im Ordner NEUE DATEIEN in der vorgegebenen Struktur ins Shopverzeichnis hochladen. Dabei werden keine bestehenden Dateien überschrieben.
+
+3)
+Unter Module > Plugin Manager ist nun das Plugin ZX Image Manager vorhanden.
+Rechts auf Installieren
+
+4)
+Nun ist unter Tools der neue Menüpunkt Bildupload für Inhaltsseiten vorhanden.
+
+5)
+Wartungsmodus wieder deaktivieren
+
+
+VERWENDUNG
+
+Unter Tools > Bildupload für Inhaltsseiten können Sie nun ihre Bilder hochladen. 
+Empfehlenswert ist, vorher einen oder mehrere Unterordner im images Verzeichnis anzulegen, die dann immer für solche Bilder auf Inhaltsseiten verwendet werden, z.B. einen Ordner namens content
+Im unteren Bereich können Sie sich bestehende Bilder anzeigen lassen und deren HTML Code kopieren, um ihn in die gewünschte Inhaltsseite einzufügen.
+Das Browsen im Hauptverzeichnis images ist aus Perfomancegründen standardmäßig deaktiviert. Falls unbedingt erforderlich können Sie das unter Konfiguration > Bilder aktivieren.
+Achten Sie generell darauf, immer Unterordner zu verwenden und nicht all Ihre Bilder einfach direkt ins images Verzeichnis zu laden, das macht Ihren Shop immer langsamer!
+
